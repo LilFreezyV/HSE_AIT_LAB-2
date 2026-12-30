@@ -3,3 +3,4 @@ __pycache__/
 finance.json
 traces/
 *.log
+session-*.md
